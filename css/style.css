@@ -752,6 +752,9 @@ textarea { min-height: 150px; resize: vertical; }
 
 /* ---- Project Team page ------------------------------------------------------ */
 .leader-grid { align-items: stretch; }
+.leader-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .leader-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .leader-grid { grid-template-columns: 1fr; } }
 .leader-card .bio { margin-top: auto; padding-top: .9rem; }
 .leader-card .card-img { aspect-ratio: 3 / 4; }
 .leader-card .card-img img { object-position: 50% 20%; }
