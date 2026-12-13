@@ -926,3 +926,18 @@ p, li, blockquote { text-wrap: pretty; }
     background-image: image-set(url("../img/joinfaculty-800.webp") type("image/webp"), url("../img/joinfaculty-800.jpg") type("image/jpeg"));
   }
 }
+/* Support the Founding (Dec 2026) */
+.page-hero.page-hero--fixed.hero-support { padding-top: 6rem; padding-bottom: 6rem; background-attachment: scroll; background-position: 65% 50%; background-image: url("../img/support-hero.jpg"); }
+.hero-support .lede + .lede { margin-top: .8rem; }
+.deflist strong { display: block; margin-bottom: .2rem; }
+.phase-timeline { list-style: none; margin: 0 auto; padding: 0; max-width: 900px; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; position: relative; }
+.phase-timeline::before { content: ""; position: absolute; top: 27px; left: 25%; right: 25%; height: 2px; background: var(--gold-pale); }
+.phase-step { position: relative; text-align: center; }
+.phase-dot { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; margin: 0 auto 1.2rem; border-radius: 50%; background: var(--paper); border: 2px solid var(--gold); color: var(--maroon); font-family: var(--serif); font-size: 1.3rem; position: relative; z-index: 1; }
+.phase-step .eyebrow { margin-bottom: .4rem; }
+.phase-step p:last-child { max-width: 380px; margin: 0 auto; color: var(--ink-soft); }
+@media (max-width: 700px) {
+  .phase-timeline { grid-template-columns: 1fr; gap: 2.4rem; }
+  .phase-timeline::before { top: 56px; bottom: 0; left: 50%; right: auto; width: 2px; height: auto; transform: translateX(-1px); opacity: .6; }
+  .phase-step { background: var(--cream); padding-bottom: .5rem; }
+}
