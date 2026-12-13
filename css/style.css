@@ -902,3 +902,27 @@ p, li, blockquote { text-wrap: pretty; }
 .prog-tracks-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--gold-pale); border-radius: 3px; }
 .prog-tracks--split .programs-sub { text-wrap: balance; }
 @media (max-width: 800px) { .prog-tracks--split { grid-template-columns: 1fr; gap: 1.6rem; } }
+.advisor-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1000px) { .advisor-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .advisor-grid { grid-template-columns: 1fr; } }
+/* Team hero (Dec 2026) — same layout as the Vision hero */
+.page-hero.page-hero--fixed.hero-team {
+  padding-top: 5rem; padding-bottom: 5rem;
+  background-attachment: scroll;
+  background-position: 60% 30%;
+  background-image: -webkit-image-set(url("../img/joinfaculty-1920.webp") type("image/webp"), url("../img/joinfaculty-1920.jpg") type("image/jpeg"));
+  background-image: image-set(url("../img/joinfaculty-1920.webp") type("image/webp"), url("../img/joinfaculty-1920.jpg") type("image/jpeg"));
+}
+@media (max-width: 1280px) {
+  .page-hero.page-hero--fixed.hero-team {
+    background-image: -webkit-image-set(url("../img/joinfaculty-1280.webp") type("image/webp"), url("../img/joinfaculty-1280.jpg") type("image/jpeg"));
+    background-image: image-set(url("../img/joinfaculty-1280.webp") type("image/webp"), url("../img/joinfaculty-1280.jpg") type("image/jpeg"));
+  }
+}
+@media (max-width: 800px) {
+  .page-hero.page-hero--fixed.hero-team {
+    padding-top: 5rem; padding-bottom: 5rem;
+    background-image: -webkit-image-set(url("../img/joinfaculty-800.webp") type("image/webp"), url("../img/joinfaculty-800.jpg") type("image/jpeg"));
+    background-image: image-set(url("../img/joinfaculty-800.webp") type("image/webp"), url("../img/joinfaculty-800.jpg") type("image/jpeg"));
+  }
+}
