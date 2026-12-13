@@ -132,11 +132,9 @@
           <li><span class="k">BIC</span><span class="v">BFSWDE33XXX</span></li>
           <li><span class="k">Bank</span><span class="v">Bank f&uuml;r Sozialwirtschaft, Cologne</span></li>
         </ul>
-        <button class="btn btn--ghost btn--small" type="button" id="copy-iban">Copy IBAN</button>
       </div>
       <figure class="bank-card-code">
         <span class="girocode-frame"><img src="img/girocode.png" alt="GiroCode: scan in your banking app to fill in the transfer details" width="236" height="236"></span>
-        <figcaption>Scan with your banking app</figcaption>
       </figure>
     </div>
   </div>
@@ -204,18 +202,5 @@
 })();
 </script>
 <script src="js/main.js?v=17" defer></script>
-<script>
-/* Copy IBAN to clipboard */
-(function () {
-  var b = document.getElementById('copy-iban');
-  if (!b || !navigator.clipboard) return;
-  b.addEventListener('click', function () {
-    navigator.clipboard.writeText('DE63370205000008328000').then(function () {
-      var t = b.textContent; b.textContent = '\u2713 Copied';
-      setTimeout(function () { b.textContent = t; }, 2000);
-    });
-  });
-})();
-</script>
 </body>
 </html>
