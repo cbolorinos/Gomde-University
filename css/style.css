@@ -858,3 +858,47 @@ p, li, blockquote { text-wrap: pretty; }
 .intro-col .eyebrow { color: var(--brand-maroon); }
 @media (max-width: 800px) { .intro-pair { grid-template-columns: 1fr; gap: 2.5rem; } }
 .hero--home .hero-actions .arrow-link { color: var(--ink); border-color: var(--ink); text-shadow: 0 1px 8px rgba(253,249,240,.8); }
+/* Vision page (Dec 2026) */
+.prog-intro { max-width: 760px; margin: -1rem auto 3rem; text-align: center; font-size: 1.1rem; }
+.prog-intro p { margin: 0; }
+.programs-lead { font-family: var(--serif); font-size: clamp(1.5rem, 2.8vw, 2rem); line-height: 1.25; color: var(--brand-maroon); padding-left: 1.2rem; border-left: 3px solid var(--gold); }
+.prog-tracks { max-width: 760px; margin: 0 auto 2rem; text-align: center; }
+.programs-sub { font-family: var(--serif); font-size: clamp(1.25rem, 2.2vw, 1.5rem); font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); margin-bottom: .8rem; text-wrap: balance; }
+.track-cards { max-width: 1000px; margin: 0 auto; gap: 1.8rem; }
+.track-cards .card { padding: 2.2rem 2.2rem 2rem; }
+.track-cards .card p { flex: 0 0 auto; }
+.track-cards .tile-title { font-family: var(--serif); font-size: 1.5rem; line-height: 1.25; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); margin-bottom: 1rem; min-height: 2.5em; }
+.track-cards .track-outcome { margin-top: .4rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.programs-note { max-width: 760px; margin: 1.4rem auto 0; text-align: center; font-style: italic; color: var(--ink-soft); font-size: .92rem; }
+.programs-close { max-width: 780px; margin: 3.2rem auto 0; text-align: center; }
+.programs-principle { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.5; color: var(--ink); padding: 1.6rem 0; border-top: 1px solid var(--gold-pale); border-bottom: 1px solid var(--gold-pale); margin-bottom: 0; text-wrap: balance; }
+@media (max-width: 800px) { .prog-intro { grid-template-columns: 1fr; gap: 1.2rem; } .track-cards .tile-title { min-height: 0; } }
+.cta-band.scroll-parallax .hero-actions .arrow-link { color: var(--ink); border-color: var(--ink); }
+.page-hero.hero-vision { padding-top: 7rem; padding-bottom: 7rem; }
+@media (max-width: 640px) { .page-hero.hero-vision { padding-top: 6rem; padding-bottom: 6rem; } }
+/* How we teach: three connected steps (Dec 2026) */
+.how-steps { list-style: none; margin: 0 auto 2.4rem; padding: 0; max-width: 1040px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4rem; position: relative; }
+.how-steps::before { content: ""; position: absolute; top: 32px; left: 16.66%; right: 16.66%; height: 2px; background: var(--gold-pale); z-index: 0; }
+.how-step { position: relative; z-index: 1; text-align: center; }
+.how-step-icon { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin: 0 auto 1.1rem; border-radius: 50%; background: var(--paper); border: 2px solid var(--gold); color: var(--gold-dark); }
+.how-step-icon .how-icon { width: 30px; height: 30px; margin: 0; }
+.how-step h3 { margin-bottom: .6rem; }
+.how-step p { margin: 0 auto; max-width: 300px; color: var(--ink-soft); font-size: .98rem; line-height: 1.65; }
+@media (max-width: 760px) {
+  .how-steps { grid-template-columns: 1fr; gap: 1.8rem; max-width: 480px; }
+  .how-steps::before { display: none; }
+  .how-step:not(:last-child)::after { content: ""; position: absolute; left: 31px; top: 64px; bottom: -1.8rem; width: 2px; background: var(--gold-pale); }
+  .how-step p { text-wrap: pretty; }
+  .how-step { display: grid; grid-template-columns: 64px 1fr; column-gap: 1.2rem; text-align: left; align-items: start; }
+  .how-step-icon { grid-row: span 2; margin: 0; }
+  .how-step h3 { margin: .9rem 0 .4rem; }
+  .how-step p { max-width: none; margin: 0; }
+}
+/* Full-width photo band (Vision, Dec 2026) */
+.photo-band { margin: 0; line-height: 0; }
+.photo-band img { display: block; width: 100%; height: clamp(260px, 38vw, 520px); object-fit: cover; object-position: 50% 55%; }
+.photo-band--lavender img { object-position: 50% 35%; }
+.prog-tracks--split { max-width: 1000px; display: grid; grid-template-columns: 1fr 1fr; gap: 2.8rem; align-items: center; text-align: left; margin: 0 auto 2.6rem; }
+.prog-tracks-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--gold-pale); border-radius: 3px; }
+.prog-tracks--split .programs-sub { text-wrap: balance; }
+@media (max-width: 800px) { .prog-tracks--split { grid-template-columns: 1fr; gap: 1.6rem; } }
