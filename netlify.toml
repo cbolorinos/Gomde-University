@@ -49,3 +49,193 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# --- UNDER CONSTRUCTION: START ---------------------------------------------
+# Sends every main page to the "under construction" page.
+# To bring the website back: delete everything from START to END.
+[[redirects]]
+  from = "/"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/index"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/index.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/vision"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/vision.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/faculty"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/faculty.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/support-the-founding"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/support-the-founding.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/contact"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/contact.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/study-with-us"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/study-with-us.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/media"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/media.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/naming-opportunities"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/naming-opportunities.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/spenden"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/spenden.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/academics"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/academics.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/advisors-collaborators"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/advisors-collaborators.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/board"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/board.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/campaign"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/campaign.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/founder"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/founder.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/founding-patrons"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/founding-patrons.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/speak-with-our-team"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/speak-with-our-team.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/ways-to-give"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/ways-to-give.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/why-now"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/why-now.html"
+  to = "/under-construction.html"
+  status = 302
+  force = true
+# --- UNDER CONSTRUCTION: END -----------------------------------------------
